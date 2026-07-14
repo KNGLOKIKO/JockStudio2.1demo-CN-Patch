@@ -1,0 +1,40 @@
+# Backup folder (contains original game files - 2GB+ copyright content)
+backup/
+
+# Intermediate work folders
+_tmp_out/
+_tmp_check/
+_tmp_*/
+textasset_dump/
+_batches/
+__pycache__/
+
+# Python cache
+*.pyc
+*.pyo
+*.pyd
+
+# Debug / intermediate outputs
+_modified_list.json
+_untranslated.json
+_untranslated_real.json
+_untrans_batch.txt
+_untrans_short.txt
+context.json
+stats.txt
+
+# Original game file copies that might leak in
+*.bundle
+*.unity3d
+
+# OS files
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
